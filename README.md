@@ -9,7 +9,7 @@ That's what I focus on: creating and contributing to apps that turn everyday dat
 
 ### 🛠️ Some things I am working on!
 - **[apple_health_stress_pipeline](https://github.com/jdavi977/apple_health_stress_pipeline)**: a data pipeline that analyzes Apple Health exports to understand stress
-- **[habit_heatmap_tracking](https://github.com/jdavi977/habit_heatmap_tracking)**: visualizes habit consistency over time as a heatmap
+- **[HeatCheck](https://github.com/jdavi977/HeatCheck)**: visualizes habit consistency over time as a heatmap
 - **[habit-rpg](https://github.com/jdavi977/habit-rpg)**: turns building habits into an RPG
 - **Open source:** contributor to [yt](https://github.com/yt-project/yt), a Python toolkit for analyzing and visualizing volumetric data
 
